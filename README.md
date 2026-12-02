@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ## Hey there 👋
 
 I'm Daksh, a final-year Electronics and Computer Science Engineering student based in India.
