@@ -1,16 +1,40 @@
 ## Hi there 👋
 
-<!--
-**dakshcodes16/dakshcodes16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hey there 👋
 
-Here are some ideas to get you started:
+I'm Daksh, a final-year Electronics and Computer Science Engineering student based in India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I mostly work on Agentic AI and Data science using Python, FastAPI, Django, and Machine Learning.
+
+I enjoy building AI-powered applications, exploring new technologies, and solving real-world problems through code.
+
+This profile is where I share my projects, experiments, and things I'm currently working on.
+
+---
+
+### Tools & Tech
+
+- **Languages:** Python, SQL, C++
+- **Frameworks:** FastAPI, Django, Streamlit
+- **AI & ML:** LangChain, LangGraph, RAG, LLMs, Scikit-learn
+- **Data Analytics:** Pandas, NumPy, Power BI, Excel
+- **Databases:** PostgreSQL, SQLite
+- **Developer Tools:** Git, GitHub, VS Code
+
+---
+
+### What I've Built
+
+- **Quizify** — AI-powered quiz generation and evaluation platform.
+- **AstraChain** — Agentic AI platform for retail supply chain and logistics.
+- **CricDash** — Cricket analytics dashboard for exploring match statistics, performance trends, and data-driven insights. 
+
+---
+
+### A Bit About Me
+
+- 🏏 Cricket fanboy.
+- 🤖 Interested in Agentic AI and intelligent automation.
+- 📊 Enjoy working with data and finding meaningful insights.
+- 🌱 Always learning and experimenting with new technologies.
+- 💻 I like building things that are simple, useful, and solve real problems.
